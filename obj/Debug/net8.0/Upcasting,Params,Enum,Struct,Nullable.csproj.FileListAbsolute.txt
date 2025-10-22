@@ -1,0 +1,15 @@
+C:\Users\Vito\Desktop\apa101\Upcasting,Params,Enum,Struct,Nullable\obj\Debug\net8.0\Upcasting,Params,Enum,Struct,Nullable.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vito\Desktop\apa101\Upcasting,Params,Enum,Struct,Nullable\obj\Debug\net8.0\Upcasting,Params,Enum,Struct,Nullable.AssemblyInfoInputs.cache
+C:\Users\Vito\Desktop\apa101\Upcasting,Params,Enum,Struct,Nullable\obj\Debug\net8.0\Upcasting,Params,Enum,Struct,Nullable.AssemblyInfo.cs
+C:\Users\Vito\Desktop\apa101\Upcasting,Params,Enum,Struct,Nullable\obj\Debug\net8.0\Upcasting,Params,Enum,Struct,Nullable.csproj.CoreCompileInputs.cache
+C:\Users\Vito\Desktop\apa101\Upcasting,Params,Enum,Struct,Nullable\obj\Debug\net8.0\Upcasting,Params,Enum,Struct,Nullable.sourcelink.json
+C:\Users\Vito\Desktop\apa101\Upcasting,Params,Enum,Struct,Nullable\bin\Debug\net8.0\Upcasting,Params,Enum,Struct,Nullable.exe
+C:\Users\Vito\Desktop\apa101\Upcasting,Params,Enum,Struct,Nullable\bin\Debug\net8.0\Upcasting,Params,Enum,Struct,Nullable.deps.json
+C:\Users\Vito\Desktop\apa101\Upcasting,Params,Enum,Struct,Nullable\bin\Debug\net8.0\Upcasting,Params,Enum,Struct,Nullable.runtimeconfig.json
+C:\Users\Vito\Desktop\apa101\Upcasting,Params,Enum,Struct,Nullable\bin\Debug\net8.0\Upcasting,Params,Enum,Struct,Nullable.dll
+C:\Users\Vito\Desktop\apa101\Upcasting,Params,Enum,Struct,Nullable\bin\Debug\net8.0\Upcasting,Params,Enum,Struct,Nullable.pdb
+C:\Users\Vito\Desktop\apa101\Upcasting,Params,Enum,Struct,Nullable\obj\Debug\net8.0\Upcasting,Params,Enum,Struct,Nullable.dll
+C:\Users\Vito\Desktop\apa101\Upcasting,Params,Enum,Struct,Nullable\obj\Debug\net8.0\refint\Upcasting,Params,Enum,Struct,Nullable.dll
+C:\Users\Vito\Desktop\apa101\Upcasting,Params,Enum,Struct,Nullable\obj\Debug\net8.0\Upcasting,Params,Enum,Struct,Nullable.pdb
+C:\Users\Vito\Desktop\apa101\Upcasting,Params,Enum,Struct,Nullable\obj\Debug\net8.0\Upcasting,Params,Enum,Struct,Nullable.genruntimeconfig.cache
+C:\Users\Vito\Desktop\apa101\Upcasting,Params,Enum,Struct,Nullable\obj\Debug\net8.0\ref\Upcasting,Params,Enum,Struct,Nullable.dll
